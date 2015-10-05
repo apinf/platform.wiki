@@ -125,10 +125,10 @@ This page contains a section for each field on the Add API Backend form. Within 
 ## HTTPS requirements
 ### API Umbrella
 > Define header values that will be set in the response regardless of whether the header is already set in the response.
-
-For example, to set default CORS headers on all responses that don"t explicitly set their own CORS headers:
-
-`Access-Control-Allow-Origin: *`
+>
+> For example, to set default CORS headers on all responses that don"t explicitly set their own CORS headers:
+>
+> `Access-Control-Allow-Origin: *`
 
 ### Apinf
 * Current:

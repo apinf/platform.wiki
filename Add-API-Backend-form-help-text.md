@@ -222,22 +222,34 @@ Placeholder text:
 
 ## Default response headers
 ### API Umbrella
+Help text:
+
 > Define header values that will be set in the response regardless of whether the header is already set in the response.
 >
 >For example, to set default CORS headers on all responses that don"t explicitly set their own CORS headers:
 >
 > `Access-Control-Allow-Origin: *`
 
+Placeholder text:
+
+> X-Example-Header: value
+
 ### Apinf
 **Not currently implemented** (Issue #503)
 
 ## Override Response Headers
 ### API Umbrella
+Help text: 
+
 > Define header values that will be set in the response regardless of whether the header is already set in the response.
 >
 > For example, to force CORS headers on all responses:
 >
 > `Access-Control-Allow-Origin: *`
+
+Placeholder text:
+
+> X-Example-Header: value
 
 ### Apinf
 **Not currently implemented** (Issue #504)

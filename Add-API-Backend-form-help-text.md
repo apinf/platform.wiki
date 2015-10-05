@@ -117,6 +117,9 @@ This page contains a section for each field on the Add API Backend form. Within 
 * Proposed:
 
 ## Append query string parameters
+### API Umbrella
+Placeholder text:
+> param1=value&param2=value
 
 * Current:
 * Proposed:

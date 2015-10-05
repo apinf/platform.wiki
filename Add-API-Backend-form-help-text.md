@@ -54,7 +54,12 @@ This page contains a section for each field on the Add API Backend form. Within 
 * Proposed:
 
 ## Url matches
+**Matching URL Prefixes** in API Umbrella
 
+* Umbrella:  Tip: We recommend using trailing slashes when configuring these URL prefixes when possible (for example, using /wind/ instead of /wind). While not necessary, this helps prevent future overlapping conflicts (for example, if someone later wants to set up /windmill/).
+Example:
+Incoming Frontend Request: http://api.data.govexample.json?param=value
+Outgoing Backend Request: http://api.data.govexample.json?param=value
 * Current:
 * Proposed:
 

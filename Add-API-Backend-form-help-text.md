@@ -154,18 +154,20 @@ Placeholder text:
 > `Access-Control-Allow-Origin: *`
 
 #### Select input options
-* Key: Inherit (default - required & return message)
-  * Value: [default?]
-* Key: Required & return message - HTTP requests will receive a message to use HTTPS
-  * Value: required_return_error
-* Key: Required & return redirects - HTTP requests will be redirected to HTTPS
-  * Value: required_return_redirect
-* Key: Transitionary & return message - Optional for existing API keys, required for new API keys
-  * Value: transition_return_error
-* Key: Transitionary & return redirects - Optional for existing API keys, required for new API keys
-  * Value: transition_return_redirect
-* Key: Optional - HTTPS is optional
-  * Value: optional
+* key -- *example*
+  * value -- *example*
+* Inherit (default - required & return message)
+  * [default?]
+* Required & return message - HTTP requests will receive a message to use HTTPS
+  * required_return_error
+* Required & return redirects - HTTP requests will be redirected to HTTPS
+  * required_return_redirect
+* Transitionary & return message - Optional for existing API keys, required for new API keys
+  * transition_return_error
+* Transitionary & return redirects - Optional for existing API keys, required for new API keys
+  * transition_return_redirect
+* Optional - HTTPS is optional
+  * optional
 
 ### Apinf
 * Current:

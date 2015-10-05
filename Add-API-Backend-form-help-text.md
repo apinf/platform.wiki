@@ -229,7 +229,7 @@ Placeholder text:
 > `Access-Control-Allow-Origin: *`
 
 ### Apinf
-** Not currently implemented** (Issue #503)
+**Not currently implemented** (Issue #503)
 
 ## Override Response Headers
 ### API Umbrella
@@ -240,7 +240,7 @@ Placeholder text:
 > `Access-Control-Allow-Origin: *`
 
 ### Apinf
-** Not currently implemented** (Issue #504)
+**Not currently implemented** (Issue #504)
 
 # Advanced Requests Rewriting
 

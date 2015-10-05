@@ -7,7 +7,10 @@ This page contains a section for each field on the Add API Backend form. Within 
 
 # Backend
 
-* Umbrella: Define the server where the API is hosted. Multiple servers can be defined to perform load balancing.
+## API Umbrella
+> Define the server where the API is hosted. Multiple servers can be defined to perform load balancing.
+
+## Apinf
 * Current:
 * Proposed:
 
@@ -24,7 +27,10 @@ This page contains a section for each field on the Add API Backend form. Within 
 
 ### Host
 
-* Umbrella: Define the host that we will listen for, and then the host the API backend is listening for.
+#### API Umbrella
+> Define the host that we will listen for, and then the host the API backend is listening for.
+
+#### Apinf
 * Current:
 * Proposed:
 
@@ -49,7 +55,10 @@ This page contains a section for each field on the Add API Backend form. Within 
 * Proposed:
 
 # Matching URL Prefixes
-* Umbrella: What URL prefixes should be routed to this backend?
+## API Umbrella
+> What URL prefixes should be routed to this backend?
+
+## Apinf
 * Current:
 * Proposed:
 

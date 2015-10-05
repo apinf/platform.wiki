@@ -7,6 +7,7 @@ This page contains a section for each field on the Add API Backend form. Within 
 
 # Backend
 
+* Umbrella: Define the server where the API is hosted. Multiple servers can be defined to perform load balancing.
 * Current:
 * Proposed:
 

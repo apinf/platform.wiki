@@ -121,16 +121,27 @@ This page contains a section for each field on the Add API Backend form. Within 
 Placeholder text:
 > param1=value&param2=value
 
+### Apinf
 * Current:
 * Proposed:
 
 ## Set headers
+### API Umbrella
+Field name: Set Request Headers
 
+Placeholder text:
+> X-Example-Header: value
+
+# Apinf
 * Current:
 * Proposed:
 
 ## HTTP basic authentication
+### API Umbrella
+Placeholder text:
+> username:password
 
+### Apinf
 * Current:
 * Proposed:
 
@@ -141,6 +152,20 @@ Placeholder text:
 > For example, to set default CORS headers on all responses that don"t explicitly set their own CORS headers:
 >
 > `Access-Control-Allow-Origin: *`
+
+#### Select input options
+* Key: Inherit (default - required & return message)
+  * Value: [default?]
+* Key: Required & return message - HTTP requests will receive a message to use HTTPS
+  * Value: required_return_error
+* Key: Required & return redirects - HTTP requests will be redirected to HTTPS
+  * Value: required_return_redirect
+* Key: Transitionary & return message - Optional for existing API keys, required for new API keys
+  * Value: transition_return_error
+* Key: Transitionary & return redirects - Optional for existing API keys, required for new API keys
+  * Value: transition_return_redirect
+* Key: Optional - HTTPS is optional
+  * Value: optional
 
 ### Apinf
 * Current:

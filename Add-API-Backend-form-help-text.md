@@ -24,6 +24,7 @@ This page contains a section for each field on the Add API Backend form. Within 
 
 ### Host
 
+* Umbrella: Define the host that we will listen for, and then the host the API backend is listening for.
 * Current:
 * Proposed:
 

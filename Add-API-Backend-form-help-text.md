@@ -172,7 +172,18 @@ Placeholder text:
 * Proposed:
 
 ## API Key Checks
+### API Umbrella
+#### Selection options (key/value)
+* key
+  * value
+* Inherit (default - required)
+  * [default?]
+* Required - API keys are mandatory
+  * [required?]
+* Disabled - API keys are optional
+  * value
 
+### Apinf
 * Current:
 * Proposed:
 
@@ -192,7 +203,18 @@ Placeholder text:
 * Proposed:
 
 ## Rate limit mode
+### API Umbrella
+#### Select options
+* key
+  * value
+* Default rate limits
+  * [default?]
+* Custom rate limits
+  * custom
+* Unlimited requests
+  * unlimited
 
+### Apinf
 * Current:
 * Proposed:
 

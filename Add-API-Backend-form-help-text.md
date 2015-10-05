@@ -255,7 +255,10 @@ Placeholder text:
 **Not currently implemented** (Issue #504)
 
 # Advanced Requests Rewriting
+## Api Umbrella
+> Modify the incoming request's URL or headers before passing it to the backend.
 
+## Apinf
 * Current:
 * Proposed:
 
@@ -290,7 +293,18 @@ Placeholder text:
 * Proposed:
 
 ## Balance algorithm
+### API Umbrella
+#### Selection options
+* key *example*
+  * value *example*
+* Least Connections
+  * least_conn
+* Round Robin
+ * round_robin
+* Source IP Hash
+  * ip_hash
 
+### Apinf
 * Current:
 * Proposed:
 
@@ -300,16 +314,56 @@ Placeholder text:
 * Proposed:
 
 ### JSON
+#### API Umbrella
+> A Handlebars template of the JSON error response. Available Handlebars variables are defined below in the Error Data section.
+>
+>Default template:
+> ```
+> {
+>   "error": {
+>     "code": {{code}},
+>     "message": {{message}}
+>   }
+> }
+> ```
 
+#### Apinf
 * Current:
 * Proposed:
 
 ### XML
+#### API Umbrella
+> A Handlebars template of the XML error response. Available Handlebars variables are defined below in the Error Data section.
+>
+> Default template:
+>
+> ```
+> <?xml version="1.0" encoding="UTF-8"?>
+> <response>
+>  <error>
+>     <code>{{code}}</code>
+>     <message>{{message}}</message>
+>   </error>
+> </response>
+> ```
 
+#### Apinf
 * Current:
 * Proposed:
 
 ### CSV
+#### API Umbrella
+> A Handlebars template of the CSV error response. Available Handlebars variables are defined below in the Error Data section.
+>
+> Default template:
+>
+> ```
+> Error Code,Error Message
+> {{code}},{{message}}
+> ```
 
+#### Apinf
+* Current:
+* Proposed:
 * Current:
 * Proposed:

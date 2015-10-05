@@ -365,5 +365,3 @@ Placeholder text:
 #### Apinf
 * Current:
 * Proposed:
-* Current:
-* Proposed:

@@ -2,80 +2,201 @@ This page contains a section for each field on the Add API Backend form. Within 
 
 # Name
 
+* Current: API's name
+* Proposed: Name of API
+
 # Backend
+
+* Current:
+* Proposed:
+
 
 ## Backend protocol
 
+* Current:
+* Proposed:
+
 ## Servers
+
+* Current:
+* Proposed:
 
 ### Host
 
+* Current:
+* Proposed:
+
 ### Port
+
+* Current:
+* Proposed:
 
 # Host
 
+* Current:
+* Proposed:
+
 ## Frontend host
+
+* Current:
+* Proposed:
 
 ## Backend host
 
+* Current:
+* Proposed:
+
 # Matching URL Prefixes
+
+* Current:
+* Proposed:
 
 ## Url matches
 
+* Current:
+* Proposed:
+
 ### Frontend prefix
+
+* Current:
+* Proposed:
 
 ### Backend prefix
 
+* Current:
+* Proposed:
+
 # Documentation
+
+* Current:
+* Proposed:
 
 ## Documentation link
 
+* Current:
+* Proposed:
+
 ## Upload documentation
+
+* Current:
+* Proposed:
 
 ### Documentation Configuration File
 
+* Current:
+* Proposed:
+
 ## Create new documentation
+
+* Current:
+* Proposed:
 
 # Global Request Settings
 
+* Current:
+* Proposed:
+
 ## Append query string parameters
+
+* Current:
+* Proposed:
 
 ## Set headers
 
+* Current:
+* Proposed:
+
 ## HTTP basic authentication
+
+* Current:
+* Proposed:
 
 ## HTTPS requirements
 
+* Current:
+* Proposed:
+
 ## API Key Checks
+
+* Current:
+* Proposed:
 
 ## Required roles
 
+* Current:
+* Proposed:
+
 ## Via HTTP header
+
+* Current:
+* Proposed:
 
 ## Via GET query parameter
 
+* Current:
+* Proposed:
+
 ## Rate limit mode
+
+* Current:
+* Proposed:
 
 # Advanced Requests Rewriting
 
+* Current:
+* Proposed:
+
 ## Rewrite
+
+* Current:
+* Proposed:
 
 ### Matcher type
 
+* Current:
+* Proposed:
+
 ### HTTP method
+
+* Current:
+* Proposed:
 
 ### Frontend matcher
 
+* Current:
+* Proposed:
+
 ### Backend replacement
+
+* Current:
+* Proposed:
 
 # Advanced Settings
 
+* Current:
+* Proposed:
+
 ## Balance algorithm
+
+* Current:
+* Proposed:
 
 ## Error templates
 
+* Current:
+* Proposed:
+
 ### JSON
+
+* Current:
+* Proposed:
 
 ### XML
 
+* Current:
+* Proposed:
+
 ### CSV
+
+* Current:
+* Proposed:

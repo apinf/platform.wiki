@@ -3,7 +3,7 @@ This page contains a section for each field on the Add API Backend form. Within 
 # Name
 
 * Current: API's name
-* Proposed: Name of API
+* Proposed: Name your API. Enter a name which describes your API the best way. 
 
 # Backend
 
@@ -17,12 +17,12 @@ This page contains a section for each field on the Add API Backend form. Within 
 
 ## Backend protocol
 
-* Current:
+* Current: Choose backend server protocol 
 * Proposed:
 
 ## Servers
 
-* Current:
+* Current: Define the server where the API is hosted. Host field is for URL of your API without 'http(s)' 
 * Proposed:
 
 ### Host
@@ -46,12 +46,12 @@ This page contains a section for each field on the Add API Backend form. Within 
 
 ## Frontend host
 
-* Current:
+* Current: Define the server where the API Umbrella instance is hosted. If API Umbrella installed locally, enter localhost as your Backend host. 
 * Proposed:
 
 ## Backend host
 
-* Current:
+* Current: Define the server where the API is hosted. 
 * Proposed:
 
 # Matching URL Prefixes
@@ -74,6 +74,12 @@ This page contains a section for each field on the Add API Backend form. Within 
 
 ### Apinf
 * Current:
+> Tip: We recommend using trailing slashes when configuring these URL prefixes when possible (for example, using /wind/ instead of /wind). While not necessary, this helps prevent future overlapping conflicts (for example, if someone later wants to set up /windmill/).
+>
+> Example:
+> Incoming Frontend Request: http://api.data.govexample.json?param=value
+> Outgoing Backend Request: http://api.data.govexample.json?param=value
+
 * Proposed:
 
 ### Frontend prefix

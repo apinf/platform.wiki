@@ -3,7 +3,7 @@ This page contains a section for each field on the Add API Backend form. Within 
 # Name
 
 * Current: API's name
-* Proposed: Name your API. Enter a name which describes your API the best way. 
+* Proposed: Enter a name which describes your API the best way. 
 
 # Backend
 
@@ -18,14 +18,15 @@ This page contains a section for each field on the Add API Backend form. Within 
 ## Backend protocol
 
 * Current: Choose backend server protocol 
-* Proposed:
+* Proposed: Choose the protocol used by your API (e.g. http or https)
 
 ## Servers
 
 * Current: Define the server where the API is hosted. Host field is for URL of your API without 'http(s)' 
-* Proposed:
+* Proposed: 
 
 ### Host
+* Proposed: Host where your API is located. 
 
 #### API Umbrella
 > Define the host that we will listen for, and then the host the API backend is listening for.

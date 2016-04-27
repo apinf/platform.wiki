@@ -35,6 +35,21 @@ Then add the IP to your /etc/hosts
 
 Now you can work with your app from browser by visit http://apinf.dev:3000
 
+### Create credentials
+
+1. Login to the api-umbrella web admin https://api-umbrella.dev/admin/login and [follow instructions](http://api-umbrella.readthedocs.org/en/latest/getting-started.html#login-to-the-web-admin).
+2. Signup to the APInf http://apinf.dev:3000/sign-up
+3. Login to the APInf web admin http://apinf.dev:3000/sign-in
+4. Fill API Umbrella settings http://apinf.dev:3000/settings
+
+```
+Host: https://apinf.dev
+API Key: [Get from step](http://api-umbrella.readthedocs.org/en/latest/getting-started.html#signup-for-an-api-key).
+Auth Token: Get from [My account page](https://apinf.dev/admin)
+Base URL: https://apinf.dev
+Elasticsearch Host: http://apinf.dev:14002
+```
+
 ### Debugging containers with docker exec
 
 This can be accomplished by grabbing the container ID with a docker ps, then passing that ID into the docker exec command:

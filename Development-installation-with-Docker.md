@@ -42,11 +42,11 @@ Now you can work with your app from browser by visit http://apinf.dev:3000
 3. Login to the APInf web admin http://apinf.dev:3000/sign-in
 4. Fill API Umbrella settings http://apinf.dev:3000/settings :
 
-* Host: https://apinf.dev
+* Host: https://api-umbrella.dev
 * API Key: [Get from step](http://api-umbrella.readthedocs.org/en/latest/getting-started.html#signup-for-an-api-key).
-* Auth Token: Get from [My account page](https://apinf.dev/admin)
-* Base URL: https://apinf.dev
-* Elasticsearch Host: http://apinf.dev:14002
+* Auth Token: Get from [My account page](https://api-umbrella.dev/admin)
+* Base URL: https://api-umbrella.dev
+* Elasticsearch Host: http://api-umbrella.dev:14002
 
 ### Debugging containers with docker exec
 

@@ -30,7 +30,7 @@ Then add the IP to your /etc/hosts
 127.0.0.1 apinf.dev api-umbrella.dev
 ```
 
-Now you can work with your app from browser by visit http://apinf.dev
+Now you can work with your app from browser by visit http://apinf.dev:3000
 
 
 ### Debugging containers with docker exec

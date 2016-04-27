@@ -4,6 +4,9 @@
 * [install with Docker on Linux](https://docs.docker.com/installation/ubuntulinux/)
 * [install with Docker compose on Linux](https://docs.docker.com/compose/install/)
 
+### Setup api-umbrella config
+
+API Umbrella configuration should be stored in the docker/api-umbrella/config/api-umbrella.yml file on host machine. You can fill it based on example docker/api-umbrella/config/api-umbrella.yml.example
 
 ### Prepare image
 

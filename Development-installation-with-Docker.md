@@ -32,7 +32,6 @@ Then add the IP to your /etc/hosts
 
 Now you can work with your app from browser by visit http://apinf.dev:3000
 
-
 ### Debugging containers with docker exec
 
 This can be accomplished by grabbing the container ID with a docker ps, then passing that ID into the docker exec command:

@@ -5,7 +5,7 @@
 ### Start APInf
 
 ```
-docker run -p 80:80 -e MONGO_URL=mongodb://localhost:27017/your_db -e ROOT_URL=http://YOUR_SITE_DOMAIN apinf/apinf:latest
+docker run -p 80:80 -e MONGO_URL=mongodb://localhost:27017/your_db -e MAIL_URL=smtp://some.mailserver.com:25 -e ROOT_URL=http://YOUR_SITE_DOMAIN apinf/apinf:latest
 ```
 
 ### Register New Account and Become Admin

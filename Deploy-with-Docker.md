@@ -10,4 +10,4 @@ docker run -p 80:80 -e MONGO_URL=mongodb://localhost:27017/your_db -e ROOT_URL=h
 
 ## Register New Account and Become Admin
 
-Register a new admin account, the first user will become Admin.
+Register a new admin account. The first user will become Admin.

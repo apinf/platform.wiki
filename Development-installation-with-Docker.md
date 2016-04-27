@@ -4,6 +4,9 @@
 * [install with Docker on Linux](https://docs.docker.com/installation/ubuntulinux/)
 * [install with Docker compose on Linux](https://docs.docker.com/compose/install/)
 
+
+### Prepare image
+
 1. Build images
 ```
 $ docker-compose build
@@ -19,6 +22,7 @@ $ docker-compose up
 See docker ip
 ```
 docker-machine ip
+=> 127.0.0.1
 ```
 
 Then add the IP to your /etc/hosts

@@ -6,7 +6,7 @@
 
 ### Setup api-umbrella config
 
-API Umbrella configuration should be stored in the docker/api-umbrella/config/api-umbrella.yml file on host machine. You can fill it based on example docker/api-umbrella/config/api-umbrella.yml.example
+API Umbrella configuration should be stored in the ```docker/api-umbrella/config/api-umbrella.yml``` file on host machine. You can fill it based on example ```docker/api-umbrella/config/api-umbrella.yml.example```
 
 ### Prepare image
 

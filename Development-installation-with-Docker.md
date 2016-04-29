@@ -62,5 +62,5 @@ root@ce9de67fdcbe:/#
 
 Add alias to bash:
 ```
-alias apinf_web='docker exec -it `docker ps | grep apinf/apinf | sed "s/ .*//"` /bin/bash'
+alias apinf_web='docker exec -it `docker ps | grep web | sed "s/ .*//"` /bin/bash'
 ```

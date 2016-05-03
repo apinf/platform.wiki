@@ -1,15 +1,14 @@
 # Install Docker
-
-* [install with Docker on Mac](https://docs.docker.com/installation/mac/) ([Activates NFS on docker-machine](https://github.com/adlogix/docker-machine-nfs))
-* [install with Docker on Linux](https://docs.docker.com/installation/ubuntulinux/)
-* [install with Docker compose on Linux](https://docs.docker.com/compose/install/)
+Review the Docker installation instructions for your Operating System:
+* [Mac](https://docs.docker.com/installation/mac/) ([Activates NFS on docker-machine](https://github.com/adlogix/docker-machine-nfs))
+* [Linux](https://docs.docker.com/installation/ubuntulinux/)
 
 Optionally [add your user to the `docker` group](https://docs.docker.com/engine/installation/linux/ubuntulinux/#create-a-docker-group).
 
 # Install Docker Compose
 
 ## Ubuntu
-On Ubuntu Linux, you can install `docker-compose` with the following command:
+[Install Docker Compose on Ubuntu Linux](https://docs.docker.com/compose/install/) with the following command:
 
 ```js
 sudo apt install docker-compose

@@ -4,6 +4,8 @@
 * [install with Docker on Linux](https://docs.docker.com/installation/ubuntulinux/)
 * [install with Docker compose on Linux](https://docs.docker.com/compose/install/)
 
+Optionally [add your user to the `docker` group](https://docs.docker.com/engine/installation/linux/ubuntulinux/#create-a-docker-group).
+
 # Install Docker Compose
 
 ## Ubuntu

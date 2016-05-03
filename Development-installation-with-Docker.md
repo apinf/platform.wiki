@@ -21,15 +21,13 @@ API Umbrella configuration should be stored in the ```docker/api-umbrella/config
 ### Prepare image
 
 1. Build images
-```
-$ docker-compose build
-```
-
+  ```
+  $ docker-compose build
+  ```
 2. Running your app in containers
-```
-$ docker-compose up
-```
-
+  ```
+  $ docker-compose up
+  ```
 3. Add apinf.dev and api-umbrella.dev hosts entry to your /etc/hosts file so you can visit them from your browser.
 
 See docker ip

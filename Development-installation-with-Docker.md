@@ -14,38 +14,42 @@ Install Docker Compose on Ubuntu Linux with the following command:
 sudo apt install docker-compose
 ```
 
-### Setup api-umbrella config
+# Edit API Umbrella configuration
 
-API Umbrella configuration should be stored in the ```docker/api-umbrella/config/api-umbrella.yml``` file on host machine. You can fill it based on example ```docker/api-umbrella/config/api-umbrella.yml.example```
+API Umbrella configuration should be stored in 
+* ```[project-root]/docker/api-umbrella/config/api-umbrella.yml``` 
 
-### Prepare image
+You can create `api-umbrella.yml` based on the example:
+* ```[project-root]/docker/api-umbrella/config/api-umbrella.yml.example```
 
-1. Build images
+# Prepare Apinf image
+
+1. Build images:
   ```
   $ docker-compose build
   ```
-2. Running your app in containers
+2. Run application containers:
   ```
   $ docker-compose up
   ```
-3. Add apinf.dev and api-umbrella.dev hosts entry to your /etc/hosts file so you can visit them from your browser.
+3. Add `apinf.dev` and `api-umbrella.dev` hosts entry to `/etc/hosts` file so you can visit them from your browser.
 
-See docker ip
+See Docker IP address:
 ```
 docker-machine ip
 => 127.0.0.1
 ```
 
-Then add the IP to your /etc/hosts
+Then add the IP to your `/etc/hosts`:
 ```
 127.0.0.1 apinf.dev api-umbrella.dev
 ```
 
 Now you can work with your app from browser by visit http://apinf.dev:3000
 
-### Create credentials
+# Create API Umbrella credentials
 
-1. Login to the api-umbrella web admin https://api-umbrella.dev/admin/login and [follow instructions](http://api-umbrella.readthedocs.org/en/latest/getting-started.html#login-to-the-web-admin).
+1. [Login to the API Umbrella web admin](http://api-umbrella.readthedocs.org/en/latest/getting-started.html#login-to-the-web-admin) https://api-umbrella.dev/admin/login
 2. Signup to the APInf http://apinf.dev:3000/sign-up
 3. Login to the APInf web admin http://apinf.dev:3000/sign-in
 4. Fill API Umbrella settings http://apinf.dev:3000/settings :
@@ -56,7 +60,7 @@ Now you can work with your app from browser by visit http://apinf.dev:3000
 * Base URL: https://api-umbrella.dev
 * Elasticsearch Host: http://api-umbrella.dev:14002
 
-### Debugging containers with docker exec
+# Debugging containers with docker exec
 
 This can be accomplished by grabbing the container ID with a docker ps, then passing that ID into the docker exec command:
 

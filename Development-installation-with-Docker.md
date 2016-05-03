@@ -6,9 +6,9 @@ Review the Docker installation instructions for your Operating System:
 Optionally [add your user to the `docker` group](https://docs.docker.com/engine/installation/linux/ubuntulinux/#create-a-docker-group).
 
 # Install Docker Compose
-
+You will also need to [install Docker Compose](https://docs.docker.com/compose/install/).
 ## Ubuntu
-[Install Docker Compose on Ubuntu Linux](https://docs.docker.com/compose/install/) with the following command:
+Install Docker Compose on Ubuntu Linux with the following command:
 
 ```js
 sudo apt install docker-compose

@@ -8,7 +8,7 @@ Audit the current server security status, e.g. via [SSL Server Test](https://www
 
 | Site name  | Baseline score | Final score | Notes |
 | ---------- | ------------- | ------------ | ------|
-| Site 1     | C             |     A        |       |
+| https://nightly.umbrella.apinf.io     | B             |     B        |       |
 | Site 2     | A             |     A+       |       |
 
 # Steps to reproduce

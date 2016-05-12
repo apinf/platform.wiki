@@ -3,3 +3,11 @@ The following instructions and example demonstrate how to harden an Apinf/API Um
 # Baseline measurement
 Audit the current server security status, e.g. via [SSL Server Test](https://www.ssllabs.com/ssltest/). Make note of the server audit results.
 
+## Results table
+| Site name  | Baseline score | Final score |
+| ---------- | ------------- | ------------ |
+| Site 1     | C             |     A        |
+| Site 1     | A             |     A+       |
+
+# Steps to reproduce
+Include any articles or feedback for other system administrators to follow.

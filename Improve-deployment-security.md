@@ -6,10 +6,10 @@ Audit the current server security status, e.g. via [SSL Server Test](https://www
 ## Results table
 *Note:* We do not need to include the actual domain name or IP.
 
-| Site name  | Baseline score | Final score |
-| ---------- | ------------- | ------------ |
-| Site 1     | C             |     A        |
-| Site 2     | A             |     A+       |
+| Site name  | Baseline score | Final score | Notes |
+| ---------- | ------------- | ------------ | ------|
+| Site 1     | C             |     A        |       |
+| Site 2     | A             |     A+       |       |
 
 # Steps to reproduce
 Include any articles or feedback for other system administrators to follow.

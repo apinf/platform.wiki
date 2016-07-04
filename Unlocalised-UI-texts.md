@@ -87,7 +87,8 @@ The list is based on an UI text audit for texts that have not been translated in
  - Details view
    - Delete (button)
    - Just now
- - Edit metadata form (opens from Metadata view)
+
+### Edit metadata form (opens from Metadata view)
    - Organization
      - Name 
      - Description
@@ -104,7 +105,8 @@ The list is based on an UI text audit for texts that have not been translated in
      - mm/dd/yyyy (format needs to be localised)
      - Service Level Agreement
   - Submit (button)
- - Send feedback form (opens from Feedback tab)
+
+### Send feedback form (opens from Feedback tab)
   - Topic
     - Feedback topic
   - Your message
@@ -115,7 +117,8 @@ The list is based on an UI text audit for texts that have not been translated in
 	- Error report
 	- Feature request
   - Submit
-- Add new issue form (opens from Backlog tab)
+
+### Add new issue form (opens from Backlog tab)
   - Title
     - Title
   - Details
@@ -131,20 +134,20 @@ The list is based on an UI text audit for texts that have not been translated in
     - Branding
     - Settings
 
-# Profile
+## Profile
     - Username
     - Company
     - API key
     - Copy API to clipboard
 
-# User account form
+## User account form
     - Change Password
       - Current Password
       - New Password
       - Confirm new Password
       - Change Password (button)
 
-# Project Branding form
+## Project Branding form
     - Project logo
 	- Choose file
 	- Cover photo
@@ -159,7 +162,7 @@ The list is based on an UI text audit for texts that have not been translated in
 	  - Url
 	- Update (button)
 
-# Settings form
+## Settings form
     - Api Umbrella
      - Host
      - API Key

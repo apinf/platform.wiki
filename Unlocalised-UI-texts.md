@@ -130,18 +130,21 @@ The list is based on an UI text audit for texts that have not been translated in
   - Menu items
     - Branding
     - Settings
-  - Profile
+
+# Profile
     - Username
     - Company
     - API key
     - Copy API to clipboard
-  - User account form
+
+# User account form
     - Change Password
       - Current Password
       - New Password
       - Confirm new Password
       - Change Password (button)
-  - Project Branding form
+
+# Project Branding form
     - Project logo
 	- Choose file
 	- Cover photo
@@ -155,7 +158,8 @@ The list is based on an UI text audit for texts that have not been translated in
 	  - Name
 	  - Url
 	- Update (button)
-  - Settings form
+
+# Settings form
     - Api Umbrella
      - Host
      - API Key

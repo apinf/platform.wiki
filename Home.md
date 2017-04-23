@@ -1,1 +1,1 @@
-Welcome to the api-umbrella-dashboard wiki!
+Welcome to the APInf Platform wiki!
